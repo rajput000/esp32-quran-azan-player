@@ -1,0 +1,48 @@
+name: Bug report
+description: Something does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to improve the project. Please do not paste Wi-Fi passwords or other secrets.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part is affected?
+      options:
+        - Azan or prayer times
+        - Quran or lecture playback
+        - Screen or menu
+        - Today screen (clock, weather, Hijri date)
+        - Wi-Fi or clock
+        - Battery or power
+        - Compiling or uploading
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: board
+    attributes:
+      label: Board
+      placeholder: Waveshare ESP32-S3-ePaper-1.54 (V2)
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Arduino IDE and esp32 core versions
+      placeholder: Arduino IDE 2.3.x, esp32 core 4.0.0
+  - type: textarea
+    id: logs
+    attributes:
+      label: Serial monitor or compiler output
+      description: Paste the last lines (115200 baud for the serial monitor).
+      render: text

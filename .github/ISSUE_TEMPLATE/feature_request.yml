@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest an idea
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+      description: Who would use it, and what does it improve?
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Does it need extra hardware?
+      description: For example a GPS module, a bigger speaker or a different board.
