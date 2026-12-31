@@ -1,0 +1,30 @@
+# Secrets - never commit these
+firmware/QuranPlayer/wifi_secrets.h
+*.pem
+*.key
+.env
+
+# Audio and media content (not distributed in this repo)
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+/sd-card/
+/SD_ready/
+azan/
+israr/
+surahs/
+
+# Build output
+build/
+*.bin
+*.elf
+*.map
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
